@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Movie Watchlist</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <h1>🎬 WATCHLIST</h1>
+      <p class="tagline">Your personal cinema, curated by you</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search for a movie..." />
+        <button id="searchBtn">Search</button>
+      </div>
+      <div id="searchResults" class="results-grid"></div>
+    </section>
+
+    <section class="watchlist-section">
+      <h2>My List</h2>
+      <p id="emptyMsg" class="empty-msg">No movies saved yet — search above to add some!</p>
+      <div id="watchlist" class="results-grid"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
